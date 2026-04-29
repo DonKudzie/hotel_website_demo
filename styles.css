@@ -1,0 +1,52 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+.logo{
+    font-weight: bold;
+}
+.nav_bar{
+    background-color: #DCF0C3;
+    margin-bottom: 0;
+}
+.nav a{
+    color: #A47251;
+}
+.nav a:hover{
+    color: black;
+}
+a .active{
+    color: #f1d9bf;
+}
+
+.hero{
+    display: flex;
+    height: 70vh;
+    justify-content: space-around;
+   
+    margin-top: 0;
+    align-items: center;
+   
+}
+.hero h1{
+    
+    font-family: "Domine", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.hero p{
+ font-size: xx-large;
+ color: grey;
+}
+.feature-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: .75rem;
+    color: white
+}
